@@ -1,14 +1,14 @@
 import { BrowserRouter,  Routes, Route } from "react-router";
 import { useState, useEffect } from "react";
-import ProtectedRoutes from "./components/ProtectedRoutes.jsx";
+import ProtectedRoutes from "./Components/ProtectedRoutes.jsx";
 import "./index.css";
 
 import "./App.css";
 import Products from "./Pages/Products.jsx";
-import SignUp from "./Pages/SignUp";
+import Signup from "./Pages/Signup";
 import Login from "./Pages/Login";
-import Footer from "./components/Footer";
-import Navbar from "./components/Navbar.jsx";
+import Footer from "./Components/Footer";
+import Navbar from "./Components/Navbar.jsx";
 
 function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
