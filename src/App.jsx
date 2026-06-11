@@ -5,9 +5,9 @@ import "./index.css";
 
 import "./App.css";
 import Products from "./Pages/Products.jsx";
-import Signup from "./Pages/Signup";
-import Login from "./Pages/Login";
-import Footer from "./Components/Footer";
+import Signup from "./Pages/Signup.jsx";
+import Login from "./Pages/Login.jsx";
+import Footer from "./Components/Footer.jsx";
 import Navbar from "./Components/Navbar.jsx";
 
 function App() {
@@ -31,12 +31,12 @@ function App() {
       <Navbar isLoggedIn={isLoggedIn} onLogout={handleLogout} />
       <main className="main-content">
         <Routes>
-          <Route path="signup" element={<SignUp />} />
+          <Route path="signup" element={<Signup />} />
           <Route path="login" element={<Login />} />
           <Route element={<ProtectedRoutes/>}>
             <Route path="products" element={<Products />} />
           </Route>
-          <Route path="/" element={<SignUp />} />
+          <Route path="/" element={<Signup />} />
         </Routes>
       </main>
       <Footer />
